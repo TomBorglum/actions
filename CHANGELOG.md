@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.5.1](https://github.com/TomBorglum/actions/compare/v3.5.0...v3.5.1) (2026-12-14)
+
+
+### Dependencies
+
+* Bump the published-actions group across 1 directory with 2 updates ([#36](https://github.com/TomBorglum/actions/issues/36)) ([ee2c137](https://github.com/TomBorglum/actions/commit/ee2c137498b57bd83cbc3d66293c8adf5973c37d))
+
 ## [3.5.0](https://github.com/TomBorglum/actions/compare/v3.4.0...v3.5.0) (2026-11-24)
 
 
